@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Library Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>📚 Library Management System</h1>
+
+    <!-- Dashboard -->
+    <div class="dashboard">
+        <div class="card">Total <span id="totalBooks">0</span></div>
+        <div class="card">Available <span id="availableBooks">0</span></div>
+        <div class="card">Borrowed <span id="borrowedBooks">0</span></div>
+    </div>
+
+    <!-- Add Book -->
+    <div class="add-book">
+        <input type="text" placeholder="Book Title">
+        <input type="text" placeholder="Author Name">
+        <button onclick="addBook()">Add Book</button>
+    </div>
+
+    <!-- Search -->
+    <input type="text" id="search" placeholder="🔍 Search books..." onkeyup="searchBook()" class="search">
+
+    <!-- Filters -->
+    <div class="filters">
+        <button onclick="filterBooks('all')">All</button>
+        <button onclick="filterBooks('Available')">Available</button>
+        <button onclick="filterBooks('Borrowed')">Borrowed</button>
+    </div>
+
+    <!-- Book List -->
+    <div id="book-list" class="book-list"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
